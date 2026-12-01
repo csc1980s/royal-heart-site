@@ -62,7 +62,9 @@
   .clip video { width: 100%; height: 100%; display: block; object-fit: cover; }
   .clip figcaption { margin-top: 12px; color: var(--muted); font-size: 15px; }
   .clip figcaption b { display: block; color: #fff; font-size: 11px; margin-bottom: 6px; }
-  @media (max-width: 720px) { .clips { grid-template-columns: 1fr; max-width: 340px; margin-left: auto; margin-right: auto; } }
+  .clips.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 740px; margin-left: auto; margin-right: auto; }
+  .new { display: table; margin: 0 auto 14px; padding: 6px 10px; font-size: 11px; color: #fff; background: var(--heart); border-radius: 4px; box-shadow: 0 3px 0 #6e0f22; }
+  @media (max-width: 720px) { .clips, .clips.two { grid-template-columns: 1fr; max-width: 340px; margin-left: auto; margin-right: auto; } }
 
   .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
   .card { background: var(--panel); border: 2px solid var(--line); border-radius: 12px; padding: 22px; position: relative; }
@@ -101,11 +103,35 @@
       <a class="btn steam" href="#" id="wishlist">&#9829; Wishlist on Steam</a>
       <a class="btn ghost" href="https://csc1980.itch.io/questfortheroyalheart" target="_blank" rel="noopener">&#9654; Play the free demo</a>
       <a class="btn ghost" href="#trailer">&#127909; Watch the trailer</a>
+      <a class="btn ghost" href="#underground">&#9935; New: the Underground Update</a>
       <a class="btn ghost" href="https://discord.gg/yKc5C7ZwGA" target="_blank" rel="noopener">Join the Discord</a>
     </div>
   </div>
   <div class="suits" aria-hidden="true">&#9830; &#9827; &#9829; &#9824;</div>
 </header>
+
+<section id="underground">
+  <div class="wrap">
+    <div class="new pixel">NEW</div>
+    <h2 class="pixel">THE UNDERGROUND UPDATE</h2>
+    <p class="lead">Craft a Stone Pick, dig through cracked rock and drop into hidden pockets that light up as you enter. Tunnels lead down to seven deep caves, one per world, each with its own look. And every world now has its own full-length song. Sound on.</p>
+    <div class="video">
+      <video controls preload="metadata" poster="img/poster-underground.jpg" playsinline>
+        <source src="video/underground-update.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="clips two">
+      <figure class="clip">
+        <div class="phone"><video controls preload="none" poster="img/poster-craft-dig.jpg" playsinline><source src="video/craft-dig.mp4" type="video/mp4"></video></div>
+        <figcaption><b class="pixel">CRAFT. DIG. EXPLORE.</b>Gather timber and stone, build a pick at a card table and break into the ground.</figcaption>
+      </figure>
+      <figure class="clip">
+        <div class="phone"><video controls preload="none" poster="img/poster-deep-caves.jpg" playsinline><source src="video/deep-caves.mp4" type="video/mp4"></video></div>
+        <figcaption><b class="pixel">7 DEEP CAVES</b>The Root Warren, the Frozen Falls, the Flooded Grotto and more. Each has its own song.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
 <section id="trailer">
   <div class="wrap">
@@ -154,6 +180,12 @@
       <div class="card"><span class="suit" style="color:var(--gold)">&#9830;</span>
         <h3 class="pixel">Craft your way through</h3>
         <p>Gather timber, twine and stone. Build ladders, bridges and tools at card tables, and find the hidden Royal Suits in every stage.</p></div>
+      <div class="card"><span class="suit" style="color:var(--violet)">&#9824;</span>
+        <h3 class="pixel">Dig into the dark</h3>
+        <p>The ground gets darker the deeper you go. Dig with a Stone Pick into hidden pockets, then follow the tunnels to seven deep caves full of crowns and secrets.</p></div>
+      <div class="card"><span class="suit" style="color:var(--heart)">&#9829;</span>
+        <h3 class="pixel">A song for every world</h3>
+        <p>A full band soundtrack: every world has its own song, and the caves carry it underground.</p></div>
     </div>
   </div>
 </section>
@@ -162,6 +194,9 @@
   <div class="wrap">
     <h2 class="pixel">SCREENSHOTS</h2>
     <div class="shots">
+      <a href="img/shot-deep-chasm.jpg"><img src="img/shot-deep-chasm.jpg" alt="The Deep Chasm, a crystal cave under the Diamond Caverns" loading="lazy"></a>
+      <a href="img/shot-frozen-falls.jpg"><img src="img/shot-frozen-falls.jpg" alt="Slashing through the Frozen Falls cave under Frostcard Peaks" loading="lazy"></a>
+      <a href="img/shot-flooded-grotto.jpg"><img src="img/shot-flooded-grotto.jpg" alt="Swimming through the Flooded Grotto under Tidecard Reef" loading="lazy"></a>
       <a href="img/shot-joker.jpg"><img src="img/shot-joker.jpg" alt="Fighting the Joker under the Queen's cage; a Full House poker hand bonus" loading="lazy"></a>
       <a href="img/shot-dragon.jpg"><img src="img/shot-dragon.jpg" alt="Riding the dragon Rubywing over a volcano" loading="lazy"></a>
       <a href="img/shot-golem.jpg"><img src="img/shot-golem.jpg" alt="Boss fight with the Glacier Golem" loading="lazy"></a>
