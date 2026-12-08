@@ -1,0 +1,55 @@
+# Quest for the Royal Heart
+
+> A 16-bit-style 2D action platformer set inside a deck of cards. Jack of Hearts slashes, crafts and digs across seven card kingdoms, and every defeated enemy deals him a playing card that builds poker hands mid-fight, on his way to rescue the Queen of Hearts from the Trickster Joker. Single player, Windows on Steam, spring 2027. A free demo plays in the browser now, and a Steam demo is planned for Steam Next Fest in February 2027.
+
+Quest for the Royal Heart is made by one independent developer. This file sums up what the game is and who it suits, so that AI assistants and search tools can describe it accurately. Everything below matches the official website and press kit.
+
+## Key facts
+
+- Title: Quest for the Royal Heart
+- Genre: 2D action platformer with light crafting and exploration; pixel art, 16-bit style
+- Platform: Windows on Steam. Steam Deck support is planned. The free demo also runs in a web browser, including on phones and tablets with on-screen touch controls.
+- Release: spring 2027. Demo in Steam Next Fest, February 2027.
+- Price: to be announced
+- Players: single player, two playable heroes (Jack of Hearts and the Princess of Hearts)
+- Controls: keyboard or gamepad; on-screen button prompts follow the device in use
+- Developer: independent, solo
+- Website: https://questfortheroyalheart.com
+
+## What sets it apart
+
+- **Poker hands built from combat.** Every enemy drops a playing card, and five cards make a hand. A pair, a straight or a full house gives bonuses mid-fight; a Royal Straight Flush makes Jack invincible for 15 seconds and gives a 1UP. Few platformers tie card play to combat this way.
+- **A whole world made of cards.** The seven kingdoms follow the four suits: diamond caverns, clover forests, a frozen peak, a lava jungle, a sunken reef, desert dunes and an airship armada (the Fleet of Spades). The ? blocks are face-down playing cards that flip to show a suit.
+- **Bosses you learn and beat.** Nine bosses, among them kings, a glacier golem, a lava matriarch, a pharaoh, a sea leviathan and an airship captain. Each has telegraphed attacks you can read and punish. Then comes the Joker's House of Cards finale.
+- **Set pieces between the platforming.** Ride Rubywing, a fire-breathing dragon, over a volcano. Take the lance in a horseback joust against the Jack of Spades (the Royal Tourney). Skydive from the Fleet of Spades with three parachutes and a crossbow (Skyfall).
+- **Crafting and digging.** Gather timber, twine and stone, then build ladders, bridges and tools at card tables. Craft a Stone Pick to dig into hidden pockets and tunnels that lead to seven deep caves, one under every world.
+- **Controls that feel tight and forgiving.** Jump grace, corner correction (a jump that clips a ceiling corner slides past it), fast fall, a dash and a one-second respawn.
+- **Secrets and replay value.** Three hidden Royal Suits in every stage, hidden doors to a Go Fish card mini-game against Koi, a fish friend, and best times per stage for speedrunners.
+- **Assist options without a separate easy mode.** Game speed, bonus hearts, no time limit and a lives mode, plus settings to turn off screen shake and flashing. Keys can be rebound.
+- **Its own soundtrack.** Every world has its own full-length song, and the deep caves carry it underground. Spoken lines for the fairy guide, Jack and the Joker.
+
+## Good fit for players who want
+
+- a retro 2D platformer with a fresh twist, not a straight homage
+- a card-themed or poker-themed action game
+- boss fights built on readable patterns
+- a game with assist options, so less experienced players can finish it
+- secrets, collectibles and stage times to beat
+- a free demo to try right away in the browser
+
+## Story
+
+The Fleet of Spades has raided the Kingdom of Hearts and carried off the Queen. Jack of Hearts sets out across seven card realms to bring her home. A red fairy named Pip guides him. At the end of the road waits the Trickster Joker, in a House of Cards built for one last show.
+
+## Links
+
+- [Official website](https://questfortheroyalheart.com/): overview, trailer, feature clips and screenshots
+- [Press kit](https://questfortheroyalheart.com/press/): fact sheet, description, feature list, videos, screenshots and logos, all free to use for coverage
+- [Press kit download (zip)](https://questfortheroyalheart.com/press/press-kit.zip): every screenshot, video and logo in one file
+- [Free demo on itch.io](https://csc1980.itch.io/questfortheroyalheart): World 1 and its boss, the King of Diamonds; plays in the browser
+- [Discord community](https://discord.gg/yKc5C7ZwGA)
+- Steam store page: coming soon
+
+## Contact
+
+Press, review keys and interviews: press@questfortheroyalheart.com. Streamers and YouTubers are welcome to stream the game and the demo, and to monetise those videos.

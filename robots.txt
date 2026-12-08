@@ -1,0 +1,5 @@
+# Quest for the Royal Heart: everything here is public and free to index, including by AI search tools.
+User-agent: *
+Allow: /
+
+Sitemap: https://questfortheroyalheart.com/sitemap.xml
