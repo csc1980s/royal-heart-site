@@ -97,7 +97,7 @@ The Fleet of Spades has raided the Kingdom of Hearts and carried off the Queen. 
 
 - [Official website](https://questfortheroyalheart.com/): overview, trailer, feature clips and screenshots
 - [Press kit](https://questfortheroyalheart.com/press/): fact sheet, description, feature list, videos, screenshots and logos, all free to use for coverage
-- [Press kit download (zip)](https://questfortheroyalheart.com/press/press-kit.zip): every screenshot, video and logo in one file
+- [Press kit download (zip)](https://questfortheroyalheart.com/press/press-kit.zip): fact sheet, logos, 20 full-size screenshots and the trailer in one file
 - [Free demo on itch.io](https://csc1980.itch.io/questfortheroyalheart): World 1 and its boss, the King of Diamonds; plays in the browser
 - [Discord community](https://discord.gg/yKc5C7ZwGA)
 - Steam store page: coming soon

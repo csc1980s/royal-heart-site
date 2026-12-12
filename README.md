@@ -22,4 +22,6 @@ Search `index.html` for **TODO** and fill in:
 - the **Discord invite** link;
 - the **press email**.
 
-Then add the gameplay video: copy a clip from `mockups/trailer_clips/` to `website/video/gameplay.webm`. Use the finished trailer once it's cut. Keep it under about 25 MB so GitHub handles it comfortably; for bigger files, upload to YouTube and embed that instead.
+The videos are made by `sh tools/web_videos.sh` and the press kit zip by `python tools/make_press_kit.py`. Both keep every
+file small enough for GitHub. Run `python tools/check_no_chips.py` before publishing: the coins are Gold Crowns, and no
+gambling imagery goes on the site.

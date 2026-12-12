@@ -8,7 +8,7 @@
 <!-- Social previews (Discord, X, Bluesky, Reddit): the image shows up when the link is shared -->
 <meta property="og:title" content="Quest for the Royal Heart">
 <meta property="og:description" content="A 16-bit platformer set inside a deck of cards. Coming to Steam.">
-<meta property="og:image" content="img/shot-joker.jpg">
+<meta property="og:image" content="img/shots/05_king-of-diamonds-stage-turns.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -89,6 +89,29 @@
 
   @media (max-width: 720px) { .facts { grid-template-columns: 1fr; } section { padding: 60px 0; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .shots img { transition: none; } }
+  /* ---------- 16:9 clip grid (2026-12 refresh) */
+  .grid169 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; margin-top: 34px; }
+  .grid169 .clip .phone { aspect-ratio: 16/9; border-radius: 10px; }
+  h3.sub { font-size: clamp(13px, 1.8vw, 17px); color: #fff; text-align: center; margin: 64px 0 8px; }
+
+  /* ---------- from first build to now: timeline with then/now sliders */
+  .era { display: grid; grid-template-columns: 210px 1fr; gap: 28px; padding: 30px 0; border-top: 2px solid var(--line); }
+  .era:first-of-type { border-top: 0; }
+  .era .when { color: var(--gold); font-size: 11px; line-height: 1.8; }
+  .era .when b { display: block; color: #fff; font-size: 13px; margin-top: 8px; }
+  .era p { color: var(--muted); margin: 14px 0 0; }
+  .era .pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .era figure { margin: 0; }
+  .era figure img { width: 100%; display: block; border: 2px solid var(--line); border-radius: 8px; background: #000; }
+  .era figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; text-align: center; }
+  .ba { position: relative; aspect-ratio: 16/9; border: 2px solid var(--line); border-radius: 8px; overflow: hidden; background: #000; --pos: 50%; }
+  .ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border: 0; border-radius: 0; }
+  .ba .then { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+  .ba::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--pos); width: 3px; margin-left: -1px; background: var(--gold); box-shadow: 0 0 8px #000; pointer-events: none; }
+  .ba input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+  .ba .tag { position: absolute; bottom: 8px; padding: 4px 7px; font: 9px 'Press Start 2P', monospace; background: rgba(13,7,22,.8); color: #fff; border-radius: 4px; pointer-events: none; }
+  .ba .tag.l { left: 8px; } .ba .tag.r { right: 8px; color: var(--gold); }
+  @media (max-width: 720px) { .era { grid-template-columns: 1fr; gap: 12px; } }
 </style>
 </head>
 <body>
@@ -104,6 +127,7 @@
       <a class="btn ghost" href="https://csc1980.itch.io/questfortheroyalheart" target="_blank" rel="noopener">&#9654; Play the free demo</a>
       <a class="btn ghost" href="#trailer">&#127909; Watch the trailer</a>
       <a class="btn ghost" href="#underground">&#9935; New: the Underground Update</a>
+      <a class="btn ghost" href="#story">&#9998; From first build to now</a>
       <a class="btn ghost" href="https://discord.gg/yKc5C7ZwGA" target="_blank" rel="noopener">Join the Discord</a>
     </div>
   </div>
@@ -116,19 +140,14 @@
     <h2 class="pixel">THE UNDERGROUND UPDATE</h2>
     <p class="lead">Craft a Stone Pick, dig through cracked rock and drop into hidden pockets that light up as you enter. Tunnels lead down to seven deep caves, one per world, each with its own look. And every world now has its own full-length song. Sound on.</p>
     <div class="video">
-      <video controls preload="metadata" poster="img/poster-underground.jpg" playsinline>
-        <source src="video/underground-update.mp4" type="video/mp4">
+      <video controls preload="metadata" poster="img/shots/poster-feat-underground-dig.jpg" playsinline>
+        <source src="video/clips/feat-underground-dig.mp4" type="video/mp4">
       </video>
     </div>
-    <div class="clips two">
-      <figure class="clip">
-        <div class="phone"><video controls preload="none" poster="img/poster-craft-dig.jpg" playsinline><source src="video/craft-dig.mp4" type="video/mp4"></video></div>
-        <figcaption><b class="pixel">CRAFT. DIG. EXPLORE.</b>Gather timber and stone, build a pick at a card table and break into the ground.</figcaption>
-      </figure>
-      <figure class="clip">
-        <div class="phone"><video controls preload="none" poster="img/poster-deep-caves.jpg" playsinline><source src="video/deep-caves.mp4" type="video/mp4"></video></div>
-        <figcaption><b class="pixel">7 DEEP CAVES</b>The Root Warren, the Frozen Falls, the Flooded Grotto and more. Each has its own song.</figcaption>
-      </figure>
+    <div class="grid169">
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-feat-cave-roots.jpg" playsinline><source src="video/clips/feat-cave-roots.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">THE ROOT WARREN</b>Roots, glowcaps and hidden crowns under the Forest of Clubs.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-feat-cave-ice.jpg" playsinline><source src="video/clips/feat-cave-ice.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">THE FROZEN FALLS</b>An ice cave under Frostcard Peaks, with its own song.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-feat-cave-water.jpg" playsinline><source src="video/clips/feat-cave-water.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">THE FLOODED GROTTO</b>Swim the drowned cave under Tidecard Reef.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -144,22 +163,58 @@
         <source src="video/trailer.mp4" type="video/mp4">
       </video>
     </div>
+  </div>
+</section>
 
-    <h2 class="pixel" id="in-action" style="margin-top:70px">SEE IT IN ACTION</h2>
-    <p class="lead">Short clips of what makes the game different. Sound on.</p>
-    <div class="clips">
-      <figure class="clip">
-        <div class="phone"><video controls preload="none" poster="img/poster-poker.jpg" playsinline><source src="video/poker-hand.mp4" type="video/mp4"></video></div>
-        <figcaption><b class="pixel">POKER HANDS</b>Every enemy drops a card. Five make a hand: a Royal Straight Flush means 15 seconds invincible and a 1UP.</figcaption>
-      </figure>
-      <figure class="clip">
-        <div class="phone"><video controls preload="none" poster="img/poster-skyfall.jpg" playsinline><source src="video/skyfall.mp4" type="video/mp4"></video></div>
-        <figcaption><b class="pixel">SKYFALL</b>Jump from the Fleet of Spades with three parachutes and a crossbow. The Snip Swifts want your chute.</figcaption>
-      </figure>
-      <figure class="clip">
-        <div class="phone"><video controls preload="none" poster="img/poster-dragon.jpg" playsinline><source src="video/dragon-ride.mp4" type="video/mp4"></video></div>
-        <figcaption><b class="pixel">RUBYWING</b>Ride the Heartwing Dragon over the volcano and burn through the Spades army with Heart-Fire.</figcaption>
-      </figure>
+<section id="story">
+  <div class="wrap">
+    <h2 class="pixel">FROM FIRST BUILD TO NOW</h2>
+    <p class="lead">Quest for the Royal Heart started as flat tiles and simple shapes drawn in code, and grew into painted 2.5D kingdoms with bosses that rewrite the room around you. Here is how it changed, one month from first build to today. Drag the sliders.</p>
+    <div class="era"><div class="when pixel">NOV 11<b>FLAT PIXELS &amp; FIRST STEPS</b></div><div><div class="pics"><div class="ba"><img src="img/story/2026-12-09_now_1-1.jpg" alt="World 1-1 today: painted crystal caverns, a sculpted 2.5D walkway, floating islands and a Card Table" loading="lazy"><img class="then" src="img/story/2026-11-11_5aed13f_1-1.jpg" alt="The first World 1-1 build: flat pastel crystal peaks, a blocky Jack and a plain purple floor" loading="lazy"><span class="tag l">NOV 11</span><span class="tag r">TODAY</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare NOV 11 and TODAY"></div></div><p>The very first playable build: flat hills, blocky sprites and simple crystal and snow stages. Even on day one, Jack could run, slash, spin in mid-air and smash suit-marked blocks. Drag the slider to see the same spot today.</p></div></div>
+    <div class="era"><div class="when pixel">NOV 11&ndash;12<b>DRAWN IN CODE</b></div><div><div class="pics"><figure><img src="img/story/_lineup_code_vs_hd.jpg" alt="Four characters, Jack of Hearts, King of Diamonds, a Briar archer and the Airship Captain, as code-drawn block sprites above their painted HD versions" loading="lazy"><figcaption>Top: drawn in code. Bottom: today</figcaption></figure><div class="ba"><img src="img/story/2026-12-09_now_1-B.jpg" alt="The same boss room with HD art on" loading="lazy"><img class="then" src="img/story/2026-12-09_now-hd-off_1-B.jpg" alt="The King of Diamonds boss room today with HD art switched off: the original code-drawn Jack and King" loading="lazy"><span class="tag l">HD OFF</span><span class="tag r">HD ON</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare HD OFF and HD ON"></div></div><p>Every character began as a few dozen coloured blocks placed by code, with no sprite sheets at all. The HD art was painted over those same characters later, and they are still there: switch HD off in today's build and the original heroes and bosses walk out.</p></div></div>
+    <div class="era"><div class="when pixel">NOV 13<b>PAINTED CAVERNS &amp; THE FIRST THRONE ROOM</b></div><div><div class="pics"><figure><img src="img/story/2026-11-13_first_king_of_hearts.jpg" alt="The first throne-room cutscene: Jack of Hearts before the tiny pixel King of Hearts" loading="lazy"><figcaption>The first throne room</figcaption></figure><figure><img src="img/story/2026-11-13_058ed1c_1-1.jpg" alt="World 1-1 two days in, with painted crystal caverns, cobblestone ground and a green Card Table" loading="lazy"><figcaption>World 1-1, two days in</figcaption></figure></div><p>Two days in, the first painted backgrounds, cobblestone floors, crafting tables and boss rooms arrived all at once, and the King of Hearts sent Jack on his quest.</p></div></div>
+    <div class="era"><div class="when pixel">NOV 13&ndash;14<b>FROM CIRCLES TO A CONTINENT</b></div><div><div class="pics"><figure><img src="img/story/2026-11-13_first_world_map.jpg" alt="The first world map: flat coloured circles and dotted paths on blue water" loading="lazy"><figcaption>The first world map</figcaption></figure><figure><img src="img/story/2026-12-09_now_map.jpg" alt="Today's illustrated world map with desert, jungle, volcano and reef islands" loading="lazy"><figcaption>The world map today</figcaption></figure></div><p>The world map started as coloured circles on flat blue water, and grew into an illustrated archipelago joined by kingdom roads and landmarks.</p></div></div>
+    <div class="era"><div class="when pixel">NOV 17&ndash;18<b>GOLD CROWNS, PIP &amp; THE REEF</b></div><div><div class="pics"><div class="ba"><img src="img/story/2026-12-09_now_6-B.jpg" alt="Today's Leviathan arena with white-capped waves and Pip giving advice" loading="lazy"><img class="then" src="img/story/2026-11-13_058ed1c_6-B.jpg" alt="The first Leviathan room, filled with deep blue water" loading="lazy"><span class="tag l">NOV 13</span><span class="tag r">TODAY</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare NOV 13 and TODAY"></div></div><p>Spinning Gold Crowns became the realm's money, Pip the Royal Pixie flew in to brief every stage, and the Leviathan fight rose from a fully sunken box up to the foaming surface.</p></div></div>
+    <div class="era"><div class="when pixel">NOV 20&ndash;27<b>OUTLINES, CARD BLOCKS &amp; LIVING PATHS</b></div><div><div class="pics"><div class="ba"><img src="img/story/2026-11-27_712dbee_1-1.jpg" alt="World 1-1 a week later with playing-card blocks and the kingdom name in the top bar" loading="lazy"><img class="then" src="img/story/2026-11-20_b7d8843_1-1.jpg" alt="World 1-1 with chop-down trees, jute tufts and Pip's speech bubble" loading="lazy"><span class="tag l">NOV 20</span><span class="tag r">NOV 27</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare NOV 20 and NOV 27"></div></div><p>Chop-down trees and jute tufts filled the opening path, crisp outlines tied Jack to the painted caverns, and playing-card blocks replaced the old question boxes. The HUD traded level numbers for kingdom names.</p></div></div>
+    <div class="era"><div class="when pixel">DEC 1<b>DEEP CAVES, FORAGING &amp; NEW HEROES</b></div><div><div class="pics" style="max-width:560px"><figure><img src="img/story/2026-12-01_008a8d6_1-1.jpg" alt="World 1-1 after the underground update, with crystal blocks, glowing mushrooms and berries" loading="lazy"><figcaption>Mushrooms, berries and crystal blocks</figcaption></figure></div><p>Crystal bricks, glowing mushrooms and wild berries took root across the stages as seven deep caves opened beneath the kingdoms, and a hero switcher arrived on the world map.</p></div></div>
+    <div class="era"><div class="when pixel">DEC 8<b>LAYERED 2.5D DIORAMAS</b></div><div><div class="pics"><div class="ba"><img src="img/story/2026-12-09_now_4-1.jpg" alt="Frostcard Peaks today: floating islands, layered pines, a frozen waterfall and dark foreground crystals" loading="lazy"><img class="then" src="img/story/2026-11-13_058ed1c_4-1.jpg" alt="Early Frostcard Peaks with flat snow tiles and plain ice blocks" loading="lazy"><span class="tag l">NOV 13</span><span class="tag r">TODAY</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare NOV 13 and TODAY"></div></div><p>Flat tiled ground gave way to real depth: floating islands drift behind Jack, sculpted rock and snow rise under his feet, waterfalls pour into the caverns and dark foreground pines sweep past the lens.</p></div></div>
+    <div class="era"><div class="when pixel">DEC 9<b>TODAY: BOSSES THAT REWRITE THE FIGHT</b></div><div><div class="pics"><figure><img src="img/story/2026-12-09_now_1-B.jpg" alt="Today's King of Diamonds hall with floating crystal islands and a crystal waterfall" loading="lazy"><figcaption>The King of Diamonds' hall today</figcaption></figure><figure><img src="img/story/2026-12-09_now_title.jpg" alt="Today's title screen: Jack and the Queen on a sunlit cliff above twin castles" loading="lazy"><figcaption>Today's title screen</figcaption></figure></div><p>Today's build: a sunlit title screen with Jack and the Queen, sculpted boss halls, and mid-fight shake-ups where bosses change the rules of the room, starting with the King of Diamonds turning the whole stage around.</p></div></div>
+    <p class="lead" style="margin-top:30px">Every screen above is the same game, built one layer at a time. You can play the first kingdom right now in the <a href="https://csc1980.itch.io/questfortheroyalheart" target="_blank" rel="noopener">free demo</a>.</p>
+  </div>
+</section>
+
+<section id="in-action">
+  <div class="wrap">
+    <h2 class="pixel">BOSSES THAT CHANGE THE RULES</h2>
+    <p class="lead">Halfway through, every boss changes the fight: the stage turns around, the lights go out, time stops, the room floods. Played by hand, sound on.</p>
+    <div class="grid169">
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-king-of-diamonds-flip.jpg" playsinline><source src="video/clips/shakeup-king-of-diamonds-flip.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">THE STAGE TURNS</b>The King of Diamonds swings the camera around his crystal hall. Finish the duel from the far side.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-tomb-eclipse.jpg" playsinline><source src="video/clips/shakeup-tomb-eclipse.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">TOMB ECLIPSE</b>Sand seals the pyramid. Slash the braziers to keep the light while the Pharaoh hunts from the dark.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-freeze-frame.jpg" playsinline><source src="video/clips/shakeup-freeze-frame.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">DEEP FREEZE</b>The Glacier Golem stops time. Only Jack keeps moving, for three seconds.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-caldera-surge.jpg" playsinline><source src="video/clips/shakeup-caldera-surge.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">CALDERA SURGE</b>Lava drowns every platform, so Rubywing carries Jack into the air.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-abyssal-flood.jpg" playsinline><source src="video/clips/shakeup-abyssal-flood.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">ABYSSAL FLOOD</b>The Leviathan floods its chamber for an underwater duel.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-ship-breaks-apart.jpg" playsinline><source src="video/clips/shakeup-ship-breaks-apart.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">THE SHIP BREAKS APART</b>A broadside blows the airship apart. Pop your chute and fight the Captain in free fall.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-duel-of-silence.jpg" playsinline><source src="video/clips/shakeup-duel-of-silence.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">DUEL OF SILENCE</b>The music stops under one spotlight. Parry the King of Spades in slow motion.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-joker-fake-flip.jpg" playsinline><source src="video/clips/shakeup-joker-fake-flip.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">JUST KIDDING!</b>The Joker fakes the stage turn and laughs at you.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-shakeup-joker-stage-flip.jpg" playsinline><source src="video/clips/shakeup-joker-stage-flip.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">THE FINAL SHOW</b>Then he turns it for real.</figcaption></figure>
+    </div>
+
+    <h3 class="sub pixel">SEE IT IN ACTION</h3>
+    <div class="grid169">
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-feat-poker-hand.jpg" playsinline><source src="video/clips/feat-poker-hand.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">POKER HANDS</b>Every enemy drops a card. Five make a hand: a Royal Straight Flush means 15 seconds invincible and a 1UP.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-feat-skyfall.jpg" playsinline><source src="video/clips/feat-skyfall.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">SKYFALL</b>Jump from the Fleet of Spades with three parachutes and a crossbow. The Snip Swifts want your chute.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-feat-rubywing-ride.jpg" playsinline><source src="video/clips/feat-rubywing-ride.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">RUBYWING</b>Ride the Heartwing Dragon over the volcano and burn through the Spades army with Heart-Fire.</figcaption></figure>
+    </div>
+
+    <h3 class="sub pixel">SEVEN WORLDS</h3>
+    <div class="grid169">
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-world-1-caverns.jpg" playsinline><source src="video/clips/world-1-caverns.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">DIAMOND CAVERNS</b>Crystal caves and floating islands.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-world-2-forest.jpg" playsinline><source src="video/clips/world-2-forest.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">FOREST OF CLUBS</b>Vines, waterfalls and a Club Flush.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-world-3-dunes.jpg" playsinline><source src="video/clips/world-3-dunes.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">SUNSCORCH DUNES</b>Sandstorms, quicksand and a pyramid.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-world-4-ice.jpg" playsinline><source src="video/clips/world-4-ice.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">FROSTCARD PEAKS</b>Ice, snow and frozen falls.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-world-5-jungle.jpg" playsinline><source src="video/clips/world-5-jungle.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">EMBERLEAF JUNGLE</b>A lava jungle under a volcano.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-world-6-reef.jpg" playsinline><source src="video/clips/world-6-reef.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">TIDECARD REEF</b>A sunken coral trench.</figcaption></figure>
+      <figure class="clip"><div class="phone"><video controls preload="none" poster="img/shots/poster-world-7-fortress.jpg" playsinline><source src="video/clips/world-7-fortress.mp4" type="video/mp4"></video></div><figcaption><b class="pixel">OBSIDIAN FORTRESS</b>Conveyors, lava and low gravity.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -194,15 +249,26 @@
   <div class="wrap">
     <h2 class="pixel">SCREENSHOTS</h2>
     <div class="shots">
-      <a href="img/shot-deep-chasm.jpg"><img src="img/shot-deep-chasm.jpg" alt="The Deep Chasm, a crystal cave under the Diamond Caverns" loading="lazy"></a>
-      <a href="img/shot-frozen-falls.jpg"><img src="img/shot-frozen-falls.jpg" alt="Slashing through the Frozen Falls cave under Frostcard Peaks" loading="lazy"></a>
-      <a href="img/shot-flooded-grotto.jpg"><img src="img/shot-flooded-grotto.jpg" alt="Swimming through the Flooded Grotto under Tidecard Reef" loading="lazy"></a>
-      <a href="img/shot-joker.jpg"><img src="img/shot-joker.jpg" alt="Fighting the Joker under the Queen's cage; a Full House poker hand bonus" loading="lazy"></a>
-      <a href="img/shot-dragon.jpg"><img src="img/shot-dragon.jpg" alt="Riding the dragon Rubywing over a volcano" loading="lazy"></a>
-      <a href="img/shot-golem.jpg"><img src="img/shot-golem.jpg" alt="Boss fight with the Glacier Golem" loading="lazy"></a>
-      <a href="img/shot-joust.jpg"><img src="img/shot-joust.jpg" alt="Jousting the Jack of Spades in the Royal Tourney" loading="lazy"></a>
-      <a href="img/shot-jungle.jpg"><img src="img/shot-jungle.jpg" alt="A Royal Straight Flush in the Emberleaf jungle: invincible and a 1UP" loading="lazy"></a>
-      <a href="img/shot-desert.jpg"><img src="img/shot-desert.jpg" alt="A spin attack in the Sunscorch Dunes" loading="lazy"></a>
+      <a href="img/shots/01_crystal-caverns.jpg"><img src="img/shots/01_crystal-caverns_960.jpg" alt="Jack leaps through the Diamond Crystal Caverns past floating crystal islands and Gold Crowns" loading="lazy"></a>
+      <a href="img/shots/02_card-table-crafting.jpg"><img src="img/shots/02_card-table-crafting_960.jpg" alt="The Card Table crafting menu: ladders, torches, the Royal Bow and suit powers made from gathered materials" loading="lazy"></a>
+      <a href="img/shots/03_deep-chasm.jpg"><img src="img/shots/03_deep-chasm_960.jpg" alt="Breaking into The Deep Chasm, a deep cave under the Diamond Caverns" loading="lazy"></a>
+      <a href="img/shots/04_koi-go-fish.jpg"><img src="img/shots/04_koi-go-fish_960.jpg" alt="Koi's Pond: Koi invites Jack to a hand of Go Fish" loading="lazy"></a>
+      <a href="img/shots/05_king-of-diamonds-stage-turns.jpg"><img src="img/shots/05_king-of-diamonds-stage-turns_960.jpg" alt="THE STAGE TURNS! The King of Diamonds swings his crystal hall around mid-fight" loading="lazy"></a>
+      <a href="img/shots/06_poker-hand-royal-straight.jpg"><img src="img/shots/06_poker-hand-royal-straight_960.jpg" alt="Five cards make a Royal Straight Flush: invincible and a 1UP" loading="lazy"></a>
+      <a href="img/shots/07_royal-tourney-joust.jpg"><img src="img/shots/07_royal-tourney-joust_960.jpg" alt="Jousting the Jack of Spades on horseback in the Royal Tourney" loading="lazy"></a>
+      <a href="img/shots/08_sunscorch-dunes.jpg"><img src="img/shots/08_sunscorch-dunes_960.jpg" alt="A sword slash across the Sunscorch Dunes" loading="lazy"></a>
+      <a href="img/shots/09_tomb-eclipse.jpg"><img src="img/shots/09_tomb-eclipse_960.jpg" alt="Tomb Eclipse: darkness fills the pyramid and Jack keeps the braziers lit against the Pharaoh Scarab Queen" loading="lazy"></a>
+      <a href="img/shots/10_frostcard-peaks.jpg"><img src="img/shots/10_frostcard-peaks_960.jpg" alt="Leaping a frozen waterfall in Frostcard Peaks" loading="lazy"></a>
+      <a href="img/shots/11_deep-freeze.jpg"><img src="img/shots/11_deep-freeze_960.jpg" alt="Deep Freeze: the Glacier Golem stops time and only Jack keeps his colour" loading="lazy"></a>
+      <a href="img/shots/12_rubywing-ride.jpg"><img src="img/shots/12_rubywing-ride_960.jpg" alt="Riding Rubywing over the caldera and breathing Heart-Fire" loading="lazy"></a>
+      <a href="img/shots/13_caldera-surge.jpg"><img src="img/shots/13_caldera-surge_960.jpg" alt="Caldera Surge: lava drowns the arena and Rubywing carries Jack above it" loading="lazy"></a>
+      <a href="img/shots/14_tidecard-reef.jpg"><img src="img/shots/14_tidecard-reef_960.jpg" alt="Swimming the coral trench of Tidecard Reef" loading="lazy"></a>
+      <a href="img/shots/15_abyssal-flood.jpg"><img src="img/shots/15_abyssal-flood_960.jpg" alt="Abyssal Flood: the Leviathan floods its chamber for an underwater duel" loading="lazy"></a>
+      <a href="img/shots/16_skyfall.jpg"><img src="img/shots/16_skyfall_960.jpg" alt="Skyfall: a parachute drop from the Fleet of Spades" loading="lazy"></a>
+      <a href="img/shots/17_ship-breaks-apart.jpg"><img src="img/shots/17_ship-breaks-apart_960.jpg" alt="The airship breaks apart and the Captain fights on in free fall" loading="lazy"></a>
+      <a href="img/shots/18_obsidian-fortress.jpg"><img src="img/shots/18_obsidian-fortress_960.jpg" alt="Crossing lava in the Obsidian Fortress of Spades" loading="lazy"></a>
+      <a href="img/shots/19_duel-of-silence.jpg"><img src="img/shots/19_duel-of-silence_960.jpg" alt="Duel of Silence: a single spotlight on the King of Spades" loading="lazy"></a>
+      <a href="img/shots/20_joker-stage-turns.jpg"><img src="img/shots/20_joker-stage-turns_960.jpg" alt="The Trickster Joker turns the stage for the final show" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -224,6 +290,7 @@
         <p>The Fleet of Spades has raided the Kingdom of Hearts and carried off the Queen. Jack of Hearts sets out across seven card realms, from diamond caverns and clover forests to a frozen peak, a lava jungle, a sunken reef and an airship armada, to bring her home.</p>
         <p>At the end of the road waits the Trickster Joker, in a House of Cards built for one last show.</p>
         <p>Screenshots on this page are free to use for coverage of the game.</p>
+        <p>Full-size 1920&times;1080 versions: click any screenshot above.</p>
         <p><a class="btn steam" href="press/" style="font-size:14px;padding:10px 16px">&#128240; Full press kit: logos, 1080p shots, videos</a></p>
       </div>
     </div>
@@ -240,5 +307,9 @@
   </div>
 </footer>
 
+<script>
+  // then/now sliders in the build story
+  document.querySelectorAll('.ba input').forEach(r => r.addEventListener('input', () => r.parentElement.style.setProperty('--pos', r.value + '%')));
+</script>
 </body>
 </html>
