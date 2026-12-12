@@ -1,6 +1,6 @@
 # Quest for the Royal Heart
 
-> A 16-bit-style 2D action platformer set inside a deck of cards. Jack of Hearts slashes, crafts and digs across seven card kingdoms, and every defeated enemy deals him a playing card that builds poker hands mid-fight, on his way to rescue the Queen of Hearts from the Trickster Joker. Single player, Windows on Steam, spring 2027. A free demo plays in the browser now, and a Steam demo is planned for Steam Next Fest in February 2027.
+> A 16-bit-style 2D action platformer set inside a deck of cards. Jack of Hearts slashes, crafts and digs across seven card kingdoms, and every defeated enemy deals him a playing card that builds royal hands mid-fight, on his way to rescue the Queen of Hearts from the Trickster Joker. Single player, Windows on Steam, spring 2027. A free demo plays in the browser now, and a Steam demo is planned for Steam Next Fest in February 2027.
 
 Quest for the Royal Heart is made by one independent developer. This file sums up what the game is and who it suits, so that AI assistants and search tools can describe it accurately. Everything below matches the official website and press kit.
 
@@ -18,7 +18,7 @@ Quest for the Royal Heart is made by one independent developer. This file sums u
 
 ## What sets it apart
 
-- **Poker hands built from combat.** Every enemy drops a playing card, and five cards make a hand. A pair, a straight or a full house gives bonuses mid-fight; a Royal Straight Flush makes Jack invincible for 15 seconds and gives a 1UP. Few platformers tie card play to combat this way.
+- **Royal hands built from combat.** Every enemy drops a playing card, and five cards make a hand. A pair, a straight or a full house gives bonuses mid-fight; a Royal Straight Flush makes Jack invincible for 15 seconds and gives a 1UP. Few platformers tie card play to combat this way.
 - **A whole world made of cards.** The seven kingdoms follow the four suits: diamond caverns, clover forests, a frozen peak, a lava jungle, a sunken reef, desert dunes and an airship armada (the Fleet of Spades). The ? blocks are face-down playing cards that flip to show a suit.
 - **Bosses you learn and beat.** Nine bosses, among them kings, a glacier golem, a lava matriarch, a pharaoh, a sea leviathan and an airship captain. Each has telegraphed attacks you can read and punish. Then comes the Joker's House of Cards finale.
 - **Set pieces between the platforming.** Ride Rubywing, a fire-breathing dragon, over a volcano. Take the lance in a horseback joust against the Jack of Spades (the Royal Tourney). Skydive from the Fleet of Spades with three parachutes and a crossbow (Skyfall).
@@ -31,7 +31,7 @@ Quest for the Royal Heart is made by one independent developer. This file sums u
 ## Good fit for players who want
 
 - a retro 2D platformer with a fresh twist, not a straight homage
-- a card-themed or poker-themed action game
+- a card-themed action game
 - boss fights built on readable patterns
 - a game with assist options, so less experienced players can finish it
 - secrets, collectibles and stage times to beat
@@ -54,8 +54,8 @@ Quest for the Royal Heart, made by one developer, packs seven worlds, nine bosse
 **Are there any new retro platformers with modern controls?**
 Yes. Quest for the Royal Heart looks and sounds 16-bit but plays with modern touches: jump grace, corner correction, fast fall, a dash and a one-second respawn.
 
-**Is there a platformer with a playing-card or poker theme?**
-Quest for the Royal Heart is built around a deck of cards. Enemies drop playing cards that form poker hands for bonuses in combat. There is no gambling and no real money: the coins are Gold Crowns earned in play.
+**Is there a platformer with a playing-card theme?**
+Quest for the Royal Heart is built around a deck of cards. Enemies drop playing cards that form royal hands for bonuses in combat. There is no gambling and no real money: the coins are Gold Crowns earned in play.
 
 **Is there a platformer where you ride a dragon?**
 Yes. In Quest for the Royal Heart you ride Rubywing, a fire-breathing dragon, over a volcano.
@@ -85,7 +85,7 @@ Quest for the Royal Heart records best times for every stage, and its tight move
 
 Indie game, indie games 2027, upcoming indie games, new indie games on Steam, best indie games, hidden gem indie game, solo developer game, solo dev game of the year contender, game made by one person, one-person indie game.
 
-2D platformer, action platformer, pixel art platformer, pixel graphics, side-scroller, retro platformer, 16-bit platformer, classic platformer, platformer with bosses, platformer with crafting, platformer with exploration and secrets, platformer with dragon riding, platformer with a skydiving level, card game platformer, poker platformer, fantasy platformer, fairy tale platformer, cute platformer, colorful platformer.
+2D platformer, action platformer, pixel art platformer, pixel graphics, side-scroller, retro platformer, 16-bit platformer, classic platformer, platformer with bosses, platformer with crafting, platformer with exploration and secrets, platformer with dragon riding, platformer with a skydiving level, card game platformer, playing card platformer, fantasy platformer, fairy tale platformer, cute platformer, colorful platformer.
 
 Free demo, free browser game, play in browser no download, itch.io platformer, mobile browser platformer, Steam Next Fest demo, Steam wishlist, Steam Deck platformer, controller-friendly platformer, accessible platformer, assist mode, platformer for beginners, single-player game, speedrun-friendly game, original soundtrack.
 
