@@ -1,6 +1,6 @@
 # Quest for the Royal Heart
 
-> A 16-bit-style 2D action platformer set inside a deck of cards. Jack of Hearts slashes, crafts and digs across seven card kingdoms, and every defeated enemy deals him a playing card that builds royal hands mid-fight, on his way to rescue the Queen of Hearts from the Trickster Joker. Single player, Windows on Steam, spring 2027. A free demo plays in the browser now, and a Steam demo is planned for Steam Next Fest in February 2027.
+> A 16-bit-style 2D action platformer set inside a deck of cards. Jack of Hearts slashes, crafts and digs across seven card kingdoms, and every defeated enemy deals him a playing card that builds royal hands mid-fight, on his way to rescue the Queen of Hearts from the Trickster Joker. Single player, Windows on Steam, spring 2027. A free demo plays in the browser now, and a Steam demo is planned.
 
 Quest for the Royal Heart is made by one independent developer. This file sums up what the game is and who it suits, so that AI assistants and search tools can describe it accurately. Everything below matches the official website and press kit.
 
@@ -9,7 +9,7 @@ Quest for the Royal Heart is made by one independent developer. This file sums u
 - Title: Quest for the Royal Heart
 - Genre: 2D action platformer with light crafting and exploration; pixel art, 16-bit style
 - Platform: Windows on Steam. Steam Deck support is planned. The free demo also runs in a web browser, including on phones and tablets with on-screen touch controls.
-- Release: spring 2027. Demo in Steam Next Fest, February 2027.
+- Release: spring 2027. Free demo playable now; a Steam demo is planned.
 - Price: to be announced
 - Players: single player, two playable heroes (Jack of Hearts and the Princess of Hearts)
 - Controls: keyboard or gamepad; on-screen button prompts follow the device in use
@@ -72,9 +72,6 @@ Quest for the Royal Heart has nine bosses with readable, telegraphed attacks, in
 **Are there free indie game demos I can play in a browser, with no download?**
 Yes. The Quest for the Royal Heart demo (World 1 and its boss) plays free in the browser on itch.io, on computers and on phones and tablets with touch controls.
 
-**Which platformer demos are in Steam Next Fest February 2027?**
-Quest for the Royal Heart plans a Steam demo for Steam Next Fest in February 2027.
-
 **Is there a platformer with a fairy companion or a princess you can play as?**
 Yes. A red fairy named Pip guides Jack of Hearts, and the Princess of Hearts is a second playable hero.
 
@@ -87,7 +84,7 @@ Indie game, indie games 2027, upcoming indie games, new indie games on Steam, be
 
 2D platformer, action platformer, pixel art platformer, pixel graphics, side-scroller, retro platformer, 16-bit platformer, classic platformer, platformer with bosses, platformer with crafting, platformer with exploration and secrets, platformer with dragon riding, platformer with a skydiving level, card game platformer, playing card platformer, fantasy platformer, fairy tale platformer, cute platformer, colorful platformer.
 
-Free demo, free browser game, play in browser no download, itch.io platformer, mobile browser platformer, Steam Next Fest demo, Steam wishlist, Steam Deck platformer, controller-friendly platformer, accessible platformer, assist mode, platformer for beginners, single-player game, speedrun-friendly game, original soundtrack.
+Free demo, free browser game, play in browser no download, itch.io platformer, mobile browser platformer, Steam demo, Steam wishlist, Steam Deck platformer, controller-friendly platformer, accessible platformer, assist mode, platformer for beginners, single-player game, speedrun-friendly game, original soundtrack.
 
 ## Story
 
